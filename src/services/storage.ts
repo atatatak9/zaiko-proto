@@ -79,62 +79,190 @@ function isValidInventoryItem(item: unknown): item is InventoryItem {
 const SAMPLE_ITEMS: InventoryItem[] = [
   {
     id: 'item-1',
-    name: 'トイレットペーパー',
-    label: '洗濯・風呂・トイレ用品',
+    name: '米',
+    label: 'ストック食品',
     purchaseHistory: [
-      { id: 'rec-1-1', date: '2026-10-24' },
-      { id: 'rec-1-2', date: '2026-09-28' },
-      { id: 'rec-1-3', date: '2026-09-02' }
     ],
-    createdAt: '2026-09-01T09:00:00Z',
-    updatedAt: '2026-10-24T10:00:00Z'
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
   },
   {
     id: 'item-2',
-    name: '食器用洗剤',
-    label: 'キッチン用品',
+    name: 'パスタ',
+    label: 'ストック食品',
     purchaseHistory: [
-      { id: 'rec-2-1', date: '2026-10-18' },
-      { id: 'rec-2-2', date: '2026-08-30' }
     ],
-    createdAt: '2026-08-30T11:00:00Z',
-    updatedAt: '2026-10-18T16:20:00Z'
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
   },
   {
     id: 'item-3',
-    name: 'コーヒー豆',
+    name: 'バター',
     label: 'ストック食品',
     purchaseHistory: [
-      { id: 'rec-3-1', date: '2026-10-10' },
-      { id: 'rec-3-2', date: '2026-09-15' },
-      { id: 'rec-3-3', date: '2026-08-20' }
     ],
-    createdAt: '2026-08-20T17:00:00Z',
-    updatedAt: '2026-10-10T12:00:00Z'
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
   },
   {
     id: 'item-4',
-    name: '洗濯洗剤',
-    label: '洗濯・風呂・トイレ用品',
-    purchaseHistory: [{ id: 'rec-4-1', date: '2026-09-10' }],
-    createdAt: '2026-09-10T08:00:00Z',
-    updatedAt: '2026-09-10T08:00:00Z'
+    name: 'マヨネーズ',
+    label: 'ストック食品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
   },
   {
     id: 'item-5',
-    name: 'オリーブオイル',
+    name: 'ケチャップ',
     label: 'ストック食品',
-    purchaseHistory: [{ id: 'rec-5-1', date: '2026-08-15' }],
-    createdAt: '2026-08-15T14:00:00Z',
-    updatedAt: '2026-08-15T14:00:00Z'
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
   },
   {
     id: 'item-6',
-    name: '目薬',
+    name: '粉チーズ',
+    label: 'ストック食品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-7',
+    name: '米油',
+    label: 'ストック食品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-8',
+    name: 'オリーブオイル',
+    label: 'ストック食品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-9',
+    name: '塩',
+    label: 'ストック食品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-10',
+    name: '酢',
+    label: 'ストック食品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-11',
+    name: '料理酒',
+    label: 'ストック食品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-12',
+    name: 'カセットコンロ',
+    label: 'キッチン用品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-13',
+    name: '食器用洗剤',
+    label: 'キッチン用品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-14',
+    name: '衣類用洗剤',
+    label: '洗濯・風呂・トイレ用品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-15',
+    name: '柔軟剤',
+    label: '洗濯・風呂・トイレ用品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-16',
+    name: 'ボディソープ',
+    label: '洗濯・風呂・トイレ用品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-17',
+    name: '風呂用洗剤',
+    label: '洗濯・風呂・トイレ用品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-18',
+    name: 'トイレットペーパー',
+    label: '洗濯・風呂・トイレ用品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-19',
+    name: 'トイレ用洗剤',
+    label: '洗濯・風呂・トイレ用品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-20',
+    name: 'ティッシュペーパー',
     label: '一般使用品',
-    purchaseHistory: [{ id: 'rec-6-1', date: '2026-09-25' }],
-    createdAt: '2026-09-25T19:00:00Z',
-    updatedAt: '2026-09-25T19:00:00Z'
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-21',
+    name: 'ハンドソープ',
+    label: '一般使用品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-22',
+    name: 'オムツ',
+    label: '育児用品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
+  },
+  {
+    id: 'item-23',
+    name: 'おしり拭き',
+    label: '育児用品',
+    purchaseHistory: [],
+    createdAt: '0001-01-01T00:00:00Z',
+    updatedAt: '0001-01-01T00:00:00Z'
   }
 ];
 

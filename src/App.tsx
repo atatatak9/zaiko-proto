@@ -34,7 +34,7 @@ export function App() {
     }, 2600);
   };
 
-  // （最新の）購入日の古い順に固定ソート
+  // （最新の）購入日の古い順に固定ソート（同日・未記録はアイテムID昇順）
   const sortedItems = useMemo(() => {
     const result = [...items];
     result.sort((a, b) => {
@@ -43,7 +43,7 @@ export function App() {
       if (!dateA && dateB) return 1; // 未記録は末尾
       if (dateA && !dateB) return -1;
       if (dateA !== dateB) return dateA.localeCompare(dateB); // 古い順 (昇順)
-      return a.name.localeCompare(b.name, 'ja');
+      return a.id.localeCompare(b.id, undefined, { numeric: true });
     });
     return result;
   }, [items]);
